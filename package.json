@@ -1,0 +1,16 @@
+{
+  "name": "first-contact",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "phone": "python3 -c \"import socket; s=socket.socket(socket.AF_INET,socket.SOCK_DGRAM); s.connect(('1.1.1.1',80)); print('On your phone, open http://%s:8080' % s.getsockname()[0]); s.close()\" && python3 -m http.server 8080 --directory public"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.12.4"
+  },
+  "dependencies": {
+    "claude": "^0.1.1"
+  }
+}
